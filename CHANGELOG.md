@@ -2,6 +2,10 @@
 
 このプロジェクトは [Semantic Versioning](https://semver.org/) を使用します。
 
+## [0.1.3-alpha.1] - 2026-12-26
+
+- Update vulnerable dependencies (security fixes).
+
 ## [0.1.2] - 2026-10-24
 
 - Update the reviewed dependencies and retain the recorded security compatibility fixes.
